@@ -1,0 +1,76 @@
+body {
+    background: #FFB6C1; /* Light Pink Background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Georgia', serif; 
+    color: #4a4a4a; 
+    overflow: hidden; 
+}
+
+.birthday-card {
+    background-color: #ffffff;
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+    animation: sparkleIn 1.5s ease-out;
+    position: relative; 
+    z-index: 10;
+}
+
+h1 {
+    font-size: 3.5em;
+    color: #e57373; 
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: #880e4f; 
+    margin-top: 0;
+    font-style: italic;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+.heart {
+    font-size: 3em;
+    margin-top: 30px;
+    animation: pulse 1s infinite alternate;
+}
+
+/* --- Confetti Styles & Animations --- */
+
+.confetti-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; 
+    z-index: 5;
+}
+
+@keyframes sparkleIn {
+    from { opacity: 0; transform: scale(0.8) translateY(20px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.1); }
+}
+
+@keyframes fall {
+    0% { transform: translateY(-100vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(720deg); opacity: 0.5; }
+}
